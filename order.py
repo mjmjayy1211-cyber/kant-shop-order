@@ -19,6 +19,7 @@ orders = [
 
 print("=== 1. 주문별 금액 ===")
 # TODO 1. 주문마다 금액(가격 x 수량의 합)을 구해 출력하세요.
+
 for order in orders:
     amount = 0  # 주문마다 0부터 다시 시작
     for name in order["items"]:
